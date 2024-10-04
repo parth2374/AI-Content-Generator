@@ -103,7 +103,10 @@ const History = () => {
                                     </div>
                                 ))}
                                 </>) : (
-                                <p>No history found.</p>
+                                <div className='flex flex-col items-center justify-center'>
+                                    <img src='https://opendoodles.s3-us-west-1.amazonaws.com/clumsy.png' className='w-full md:w-full lg:w-[40%] mt-[10%] md:mt-[10%] lg:mt-[2%]' />
+                                    <p className='mt-[10%] md:mt-[10%] lg:mt-[2%] font-bold text-sm md:text-xl lg:text-2xl text-center'>No searches found. Once you start searching, your history will show up here!</p>
+                                </div>
                             )}
                             </>}
                     </div>
