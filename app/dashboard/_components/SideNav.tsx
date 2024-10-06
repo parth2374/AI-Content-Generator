@@ -45,7 +45,7 @@ const SideNav = ({ closeSideNav }: PROPS) => {
     return (
         <div className='h-screen relative p-5 shadow-sm border mt-4 md:mt-0 lg:mt-0'>
             <div className='flex justify-center'>
-                <Image src={'/logo.svg'} alt='logo' width={100} height={100} />
+                <img src={'https://www.logoai.com/oss/icons/2021/10/27/l1eXTxm2w7TM6t9.png'} alt='logo' width={60} height={60} />
             </div>
 
             <div className='mt-10'>
