@@ -72,7 +72,7 @@ const CreateNewContent = (props: PROPS) => {
             <Link href={'/dashboard'}>
                 <Button className='shadow-xl'><ArrowLeft /> Back</Button>
             </Link>
-            <div className='grid grid-cols-1 md:grid-cols-3 gap-5 py-5'>
+            <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 py-5'>
                 {/* Form Section */}
                 <FormSection loading={loading} selectedTemplate={selectedTemplate} userFormInput={(v: any) => GenerateAIContent(v)} />
 
