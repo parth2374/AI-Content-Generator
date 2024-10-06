@@ -47,7 +47,7 @@ const OutputSection = ({ aiOutput }: PROPS) => {
             >
                 <Editor
                     editorState={editorState}
-                    onEditorStateChange={setEditorState}
+                    onChange={setEditorState}
                     readOnly={true} // Make the editor read-only
                     placeholder="This is where your generated result appears."
                 />
