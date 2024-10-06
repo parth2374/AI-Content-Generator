@@ -43,7 +43,7 @@ const SideNav = ({ closeSideNav }: PROPS) => {
     }, [])
 
     return (
-        <div className='h-screen relative p-5 shadow-sm border'>
+        <div className='h-screen relative p-5 shadow-sm border mt-4 md:mt-0 lg:mt-0'>
             <div className='flex justify-center'>
                 <Image src={'/logo.svg'} alt='logo' width={100} height={100} />
             </div>
@@ -58,7 +58,7 @@ const SideNav = ({ closeSideNav }: PROPS) => {
                     </Link>
                 ))}
             </div>
-            <div className='absolute bottom-10 left-0 w-full'>
+            <div className='absolute bottom-10 left-0 w-full mb-12 md:mb-0 lg:mb-0'>
                 <UsageTrack closeSideNav={closeSideNav} />
             </div>
         </div>
